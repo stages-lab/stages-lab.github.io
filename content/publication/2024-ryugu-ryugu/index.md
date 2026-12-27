@@ -16,6 +16,7 @@ date: '2024-04-01T00:00:00Z'
 publishDate: '2024-04-01T00:00:00Z'
 
 doi: '10.3390/geosciences14040111'
+url_pdf: '/stages-lab/pdf/Northrup-2024.pdf'
 
 publication_types: ['article-journal']
 

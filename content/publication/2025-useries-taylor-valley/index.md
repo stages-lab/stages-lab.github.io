@@ -11,6 +11,7 @@ date: '2025-11-01T00:00:00Z'
 publishDate: '2025-11-01T00:00:00Z'
 
 doi: '10.1016/j.chemgeo.2024.122463'
+url_pdf: '/stages-lab/pdf/Edwards-2025.pdf'
 
 publication_types: ['article-journal']
 

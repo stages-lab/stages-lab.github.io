@@ -11,6 +11,7 @@ date: '2023-06-01T00:00:00Z'
 publishDate: '2023-06-01T00:00:00Z'
 
 doi: '10.1016/j.earscirev.2023.104495'
+url_pdf: '/stages-lab/pdf/Rasbury-2023.pdf'
 
 publication_types: ['article-journal']
 

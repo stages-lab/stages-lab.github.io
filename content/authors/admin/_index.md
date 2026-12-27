@@ -43,9 +43,9 @@ social:
   - icon: google-scholar
     icon_pack: ai
     link: https://scholar.google.com/citations?user=ST_EM7wAAAAJ&hl=en&oi=ao
-  - icon: github
+  - icon: linkedin
     icon_pack: fab
-    link: https://github.com/gavinpiccione
+    link: https://www.linkedin.com/in/gavin-piccione/
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -55,7 +55,10 @@ highlight_name: true
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Principal Investigators
+  - Principal Investigator
 ---
 
 Gavin Piccione is an Assistant Professor in the Department of Geology and Environmental Science at the University of Pittsburgh, where he leads the STAGES lab. His research uses isotope geochemistry and geochronology to reconstruct how Earth's climate and surface environments have changed over geologic time, drawing on records preserved in lakes, ice, and sediments. Before joining Pitt, he was a postdoctoral researcher at Brown University and earned his PhD at the University of California, Santa Cruz.
+
+<a href="/stages-lab/files/cv.pdf" target="_blank" rel="noopener">Download curriculum vitae here</a>
+

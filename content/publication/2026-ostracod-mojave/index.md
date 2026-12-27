@@ -16,6 +16,7 @@ date: '2026-08-01T00:00:00Z'
 publishDate: '2026-08-01T00:00:00Z'
 
 doi: '10.1016/j.palaeo.2026.114150'
+url_pdf: '/stages-lab/pdf/Dubey-2026.pdf'
 
 publication_types: ['article-journal']
 

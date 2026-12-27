@@ -13,6 +13,7 @@ date: '2022-11-01T00:00:00Z'
 publishDate: '2022-11-01T00:00:00Z'
 
 doi: '10.1126/sciadv.abp9329'
+url_pdf: '/stages-lab/pdf/edwards-2022.pdf'
 
 publication_types: ['article-journal']
 
