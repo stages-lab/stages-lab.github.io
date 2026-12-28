@@ -12,7 +12,7 @@ sections:
           <div class="theme-card">
             <div class="theme-card-top" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem;">
               <div class="theme-card-img" style="flex: 0 0 auto;">
-                <img src="/stages-lab/images/GlacialEnvironment.png" alt="Glacial environment">
+                <img src="/images/GlacialEnvironment.png" alt="Glacial environment">
               </div>
               <div class="theme-card-body" style="flex: 1 1 0; min-width: 0;">
                 <h3>Ice Sheet Evolution</h3>
@@ -27,7 +27,7 @@ sections:
               </div>
               <div class="research-project">
                 <strong>The Laurentide Ice Sheet (NSF)</strong><br>
-                <em>We investigate sedimentary records of subglacial and proglacial conditions in the now-extinct Laurentide Ice Sheet. Using U-series geochronology to date carbonates that formed beneath the Laurentide at Baffin Island, Canada, we identified three distinct episodes of ice sheet surging coinciding with Heinrich stadials one through three. This is the first terrestrial archive of millennial cycles of enhanced Laurentide ice flow, providing evidence that ocean thermal forcing likely triggered Heinrich events (<a href="/stages-lab/pdf/edwards-2022.pdf" target="_blank" rel="noopener">Edwards et al., 2022</a>).</em>
+                <em>We investigate sedimentary records of subglacial and proglacial conditions in the now-extinct Laurentide Ice Sheet. Using U-series geochronology to date carbonates that formed beneath the Laurentide at Baffin Island, Canada, we identified three distinct episodes of ice sheet surging coinciding with Heinrich stadials one through three. This is the first terrestrial archive of millennial cycles of enhanced Laurentide ice flow, providing evidence that ocean thermal forcing likely triggered Heinrich events (<a href="/pdf/edwards-2022.pdf" target="_blank" rel="noopener">Edwards et al., 2022</a>).</em>
               </div>
               <div class="research-project">
                 <strong>Deep Time Ice Sheet Oxygen Compositions (NSF)</strong><br>
@@ -38,7 +38,7 @@ sections:
           <div class="theme-card" style="margin-top: 2rem;">
             <div class="theme-card-top" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem;">
               <div class="theme-card-img" style="flex: 0 0 auto;">
-                <img src="/stages-lab/images/Glacier.png" alt="Glacial weathering">
+                <img src="/images/Glacier.png" alt="Glacial weathering">
               </div>
               <div class="theme-card-body" style="flex: 1 1 0; min-width: 0;">
                 <h3>Glacial Biogeochemistry</h3>
@@ -49,7 +49,7 @@ sections:
               <h4 class="related-head">Related Projects</h4>
               <div class="research-project">
                 <strong>Antarctic Subglacial Carbon Cycling</strong><br>
-                <em>Ice sheets grind bedrock into reactive sediment and isolate subglacial waters from the atmosphere, so chemical weathering beneath the ice relies on other sources of acidity, such as microbial oxidation of rock-derived organic carbon. The source of this acidity determines whether subglacial silicate weathering removes atmospheric CO<sub>2</sub> or releases geologic carbon, linking ice sheets to the global carbon cycle (<a href="/stages-lab/pdf/Munoz-2026.pdf" target="_blank" rel="noopener">Munoz et al., 2026</a>).</em>
+                <em>Ice sheets grind bedrock into reactive sediment and isolate subglacial waters from the atmosphere, so chemical weathering beneath the ice relies on other sources of acidity, such as microbial oxidation of rock-derived organic carbon. The source of this acidity determines whether subglacial silicate weathering removes atmospheric CO<sub>2</sub> or releases geologic carbon, linking ice sheets to the global carbon cycle (<a href="/pdf/Munoz-2026.pdf" target="_blank" rel="noopener">Munoz et al., 2026</a>).</em>
               </div>
               <div class="research-project">
                 <strong>Thermogenic Methane Beneath the Antarctic Ice Sheet</strong><br>
@@ -57,18 +57,18 @@ sections:
               </div>
               <div class="research-project">
                 <strong>Glacial Erosion in Taylor Valley, Antarctica</strong><br>
-                <em>Using uranium-series isotopes as tracers of physical and chemical weathering, we found that glacial drift sediments in Taylor Valley record extensive chemical alteration, whereas sediment entrained in the basal ice of Taylor Glacier indicates recent comminution and active incision of upper Taylor Valley (<a href="/stages-lab/pdf/Edwards-2025.pdf" target="_blank" rel="noopener">Edwards et al., 2025</a>).</em>
+                <em>Using uranium-series isotopes as tracers of physical and chemical weathering, we found that glacial drift sediments in Taylor Valley record extensive chemical alteration, whereas sediment entrained in the basal ice of Taylor Glacier indicates recent comminution and active incision of upper Taylor Valley (<a href="/pdf/Edwards-2025.pdf" target="_blank" rel="noopener">Edwards et al., 2025</a>).</em>
               </div>
               <div class="research-project">
                 <strong>Glaciers and Ice Sheets as Nutrient Factories</strong><br>
-                <em>Water at the base of ice sheets can remain in contact with rock for thousands of years, allowing chemical weathering, often mediated by chemosynthetic organisms, to release nutrients like iron and manganese that can fertilize polar oceans when discharged. We linked subglacial iron and manganese mobilization in Antarctica to climate-driven changes in ice motion, suggesting a connection between climate cycles and glacial nutrient fluxes (<a href="/stages-lab/pdf/Piccione-2025.pdf" target="_blank" rel="noopener">Piccione et al., 2025</a>).</em>
+                <em>Water at the base of ice sheets can remain in contact with rock for thousands of years, allowing chemical weathering, often mediated by chemosynthetic organisms, to release nutrients like iron and manganese that can fertilize polar oceans when discharged. We linked subglacial iron and manganese mobilization in Antarctica to climate-driven changes in ice motion, suggesting a connection between climate cycles and glacial nutrient fluxes (<a href="/pdf/Piccione-2025.pdf" target="_blank" rel="noopener">Piccione et al., 2025</a>).</em>
               </div>
             </div>
           </div>
           <div class="theme-card" style="margin-top: 2rem;">
             <div class="theme-card-top" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem;">
               <div class="theme-card-img" style="flex: 0 0 auto;">
-                <img src="/stages-lab/images/WesternUSHydroclimatee.png" alt="Western US hydroclimate">
+                <img src="/images/WesternUSHydroclimatee.png" alt="Western US hydroclimate">
               </div>
               <div class="theme-card-body" style="flex: 1 1 0; min-width: 0;">
                 <h3>Western US Hydroclimate</h3>
@@ -79,7 +79,7 @@ sections:
               <h4 class="related-head">Related Projects</h4>
               <div class="research-project">
                 <strong>Glacial Lake Mojave (NSF)</strong><br>
-                <em>Using a core-to-shore approach that pairs grain size and ostracod geochemistry from a depocenter core with shoreline tufa geochemistry, we show that Lake Mojave persisted from the Last Glacial Maximum through the deglaciation and that modest changes in winter precipitation strongly modulated water availability in the southwestern US (<a href="/stages-lab/pdf/Mojave-2026.pdf" target="_blank" rel="noopener">Piccione et al., 2026</a>). Ostracod assemblages from the same core link shifts in species distributions to climate-driven deepening and freshening of the lake during Heinrich Stadial 1 (<a href="/stages-lab/pdf/Dubey-2026.pdf" target="_blank" rel="noopener">Dubey et al., 2026</a>).</em>
+                <em>Using a core-to-shore approach that pairs grain size and ostracod geochemistry from a depocenter core with shoreline tufa geochemistry, we show that Lake Mojave persisted from the Last Glacial Maximum through the deglaciation and that modest changes in winter precipitation strongly modulated water availability in the southwestern US (<a href="/pdf/Mojave-2026.pdf" target="_blank" rel="noopener">Piccione et al., 2026</a>). Ostracod assemblages from the same core link shifts in species distributions to climate-driven deepening and freshening of the lake during Heinrich Stadial 1 (<a href="/pdf/Dubey-2026.pdf" target="_blank" rel="noopener">Dubey et al., 2026</a>).</em>
               </div>
               <div class="research-project">
                 <strong>Eocene Climate and Taphonomy in the Green River Formation</strong><br>
@@ -90,7 +90,7 @@ sections:
           <div class="theme-card" style="margin-top: 2rem;">
             <div class="theme-card-top" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem;">
               <div class="theme-card-img" style="flex: 0 0 auto;">
-                <img src="/stages-lab/images/FluoriteREE_C.png" alt="Fluorite and rare earth elements">
+                <img src="/images/FluoriteREE_C.png" alt="Fluorite and rare earth elements">
               </div>
               <div class="theme-card-body" style="flex: 1 1 0; min-width: 0;">
                 <h3>Critical Mineral Genesis</h3>
@@ -101,7 +101,7 @@ sections:
               <h4 class="related-head">Related Projects</h4>
               <div class="research-project">
                 <strong>Tracking Ore-Bearing Fluids at Round Top, Texas</strong><br>
-                <em>Rare earth element (REE) ores at the Round Top laccolith in West Texas are concentrated in a carbonate mineral that formed during a hydrothermal event more than 30 million years after the laccolith was emplaced. This work included some of the first U-Pb dating of fluorite and nacrite, hydrothermal minerals commonly associated with REE ore deposits (<a href="/stages-lab/pdf/piccione-2019.pdf" target="_blank" rel="noopener">Piccione et al., 2019</a>).</em>
+                <em>Rare earth element (REE) ores at the Round Top laccolith in West Texas are concentrated in a carbonate mineral that formed during a hydrothermal event more than 30 million years after the laccolith was emplaced. This work included some of the first U-Pb dating of fluorite and nacrite, hydrothermal minerals commonly associated with REE ore deposits (<a href="/pdf/piccione-2019.pdf" target="_blank" rel="noopener">Piccione et al., 2019</a>).</em>
               </div>
             </div>
           </div>

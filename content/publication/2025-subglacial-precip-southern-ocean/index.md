@@ -12,7 +12,7 @@ date: '2025-04-01T00:00:00Z'
 publishDate: '2025-04-01T00:00:00Z'
 
 doi: '10.1029/2024GL110756'
-url_pdf: '/stages-lab/pdf/Gagliardi-2025.pdf'
+url_pdf: '/pdf/Gagliardi-2025.pdf'
 
 publication_types: ['article-journal']
 

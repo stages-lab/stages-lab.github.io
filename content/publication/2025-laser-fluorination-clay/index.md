@@ -12,7 +12,7 @@ date: '2025-03-01T00:00:00Z'
 publishDate: '2025-03-01T00:00:00Z'
 
 doi: '10.1002/rcm.10021'
-url_pdf: '/stages-lab/pdf/Gagnon-2025.pdf'
+url_pdf: '/pdf/Gagnon-2025.pdf'
 
 publication_types: ['article-journal']
 

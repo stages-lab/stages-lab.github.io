@@ -17,7 +17,7 @@ date: '2019-09-01T00:00:00Z'
 publishDate: '2019-09-01T00:00:00Z'
 
 doi: '10.1130/GES02139.1'
-url_pdf: '/stages-lab/pdf/piccione-2019.pdf'
+url_pdf: '/pdf/piccione-2019.pdf'
 
 publication_types: ['article-journal']
 

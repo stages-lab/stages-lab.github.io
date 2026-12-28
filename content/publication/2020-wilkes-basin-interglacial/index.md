@@ -17,7 +17,7 @@ date: '2020-07-01T00:00:00Z'
 publishDate: '2020-07-01T00:00:00Z'
 
 doi: '10.1038/s41586-020-2484-5'
-url_pdf: '/stages-lab/pdf/blackburn-2020.pdf'
+url_pdf: '/pdf/blackburn-2020.pdf'
 
 publication_types: ['article-journal']
 

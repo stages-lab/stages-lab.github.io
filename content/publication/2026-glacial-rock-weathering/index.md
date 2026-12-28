@@ -15,7 +15,7 @@ date: '2026-07-01T00:00:00Z'
 publishDate: '2026-07-01T00:00:00Z'
 
 doi: '10.1029/2025GL119541'
-url_pdf: '/stages-lab/pdf/Munoz-2026.pdf'
+url_pdf: '/pdf/Munoz-2026.pdf'
 
 publication_types: ['article-journal']
 

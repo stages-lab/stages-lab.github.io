@@ -10,7 +10,7 @@ date: '2025-02-01T00:00:00Z'
 publishDate: '2025-02-01T00:00:00Z'
 
 doi: '10.1029/2025GL115420'
-url_pdf: '/stages-lab/pdf/Ramos-2025.pdf'
+url_pdf: '/pdf/Ramos-2025.pdf'
 
 publication_types: ['article-journal']
 

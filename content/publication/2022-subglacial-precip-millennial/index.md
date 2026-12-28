@@ -18,7 +18,7 @@ date: '2022-09-01T00:00:00Z'
 publishDate: '2022-09-01T00:00:00Z'
 
 doi: '10.1038/s41467-022-33009-1'
-url_pdf: '/stages-lab/pdf/piccione-2022.pdf'
+url_pdf: '/pdf/piccione-2022.pdf'
 
 publication_types: ['article-journal']
 

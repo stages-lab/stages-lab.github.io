@@ -15,7 +15,7 @@ publishDate: '2026-06-01T00:00:00Z'
 doi: '10.1029/2025PA005309'
 
 publication_types: ['article-journal']
-url_pdf: '/stages-lab/pdf/Nigro-2026.pdf'
+url_pdf: '/pdf/Nigro-2026.pdf'
 
 publication: '*Paleoceanography and Paleoclimatology* 41, e2025PA005309'
 publication_short: '*Paleoceanography and Paleoclimatology*'

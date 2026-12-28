@@ -12,7 +12,7 @@ date: '2025-06-01T00:00:00Z'
 publishDate: '2025-06-01T00:00:00Z'
 
 doi: '10.5194/tc-19-2247-2025'
-url_pdf: '/stages-lab/pdf/Piccione-2025.pdf'
+url_pdf: '/pdf/Piccione-2025.pdf'
 
 publication_types: ['article-journal']
 
