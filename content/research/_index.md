@@ -38,7 +38,7 @@ sections:
           <div class="theme-card" style="margin-top: 2rem;">
             <div class="theme-card-top" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem;">
               <div class="theme-card-img" style="flex: 0 0 auto;">
-                <img src="/stages-lab/images/Glacier.jpg" alt="Glacial weathering">
+                <img src="/stages-lab/images/Glacier.png" alt="Glacial weathering">
               </div>
               <div class="theme-card-body" style="flex: 1 1 0; min-width: 0;">
                 <h3>Glacial Biogeochemistry</h3>

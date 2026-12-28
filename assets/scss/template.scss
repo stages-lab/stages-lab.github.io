@@ -8,12 +8,37 @@
   justify-content: center;
 }
 
+// ===== Header logo =====
+.navbar-brand img {
+  max-height: 38px !important;
+  width: auto !important;
+}
+.navbar-brand {
+  padding-top: 0.6rem !important;
+  padding-bottom: 0.6rem !important;
+  margin-right: 2.5rem !important;
+}
+
 // ===== STAGES footer =====
-// Widen the footer so logo + contact sit side by side instead of stacking
+// Navy in both modes, to match the header
+.page-footer,
+.dark .page-footer {
+  background-color: #1C2541 !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  margin-top: 2rem !important;
+}
+.page-footer p,
+.page-footer .copyright,
+.page-footer .powered-by {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+// Narrower footer so logo + contact sit closer together
 .page-footer .container {
-  max-width: 1140px !important;
-  padding-top: 1.25rem !important;
-  padding-bottom: 1.25rem !important;
+  max-width: 960px !important;
+  padding-top: 1.5rem !important;
+  padding-bottom: 0.75rem !important;
 }
 .stages-footer {
   display: flex !important;
@@ -23,19 +48,56 @@
   gap: 1.5rem;
 }
 .stages-footer-logo img {
-  height: 140px !important;
+  height: 90px !important;
   width: auto !important;
   display: block;
 }
 .stages-footer-contact {
   font-size: 0.8rem;
   line-height: 1.5;
-  opacity: 0.85;
   text-align: right;
 }
+.stages-footer-contact * {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
 .stages-footer-contact a {
-  color: inherit;
   text-decoration: underline;
+}
+.stages-footer-contact a:hover {
+  color: #E9A55B !important;
+}
+
+// Remove the theme's built-in spacing inside the footer
+.page-footer footer {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.stages-footer {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.page-footer .container {
+  max-width: 960px !important;
+  padding-top: 1.5rem !important;
+  padding-bottom: 0 !important;
+}
+
+/* "Contact Information" heading above the address */
+.stages-footer-contact::before {
+  content: "Contact Information";
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 0.4rem;
+}
+// Copyright line closer to the content above
+.page-footer .powered-by,
+.page-footer .copyright {
+  margin-top: 0.75rem !important;
+  padding-bottom: 0.5rem !important;
 }
 
 // Hide the "Published with Hugo Blox" line, keep the copyright
@@ -43,23 +105,25 @@
   display: none !important;
 }
 
-// Push the banner text to the bottom of the image
-.stages-banner {
-  display: flex !important;
-  align-items: flex-end !important;
-  min-height: 100vh;
-}
-.stages-banner .row {
-  width: 100%;
-  padding-bottom: 4rem;
-}
-
 /* Hide placeholder avatars until real photos are added */
 .avatar {
   display: none !important;
 }
 
-/* ===== Research theme cards ===== */
+/* ===== Site-wide background ===== */
+/* Light mode (default) */
+body,
+.page-body {
+  background-color: #FAF7F2 !important;
+}
+/* Dark mode */
+body.dark,
+.dark body,
+.dark .page-body {
+  background-color: #232E4D !important;
+}
+
+/* ===== Research theme cards: layout ===== */
 .research-themes {
   display: flex;
   flex-direction: column;
@@ -68,8 +132,6 @@
 .theme-card {
   display: flex;
   flex-direction: column;
-  background-color: #2D3E4B;
-  border: 1px solid #3B5060;
   border-radius: 12px;
   padding: 1.75rem;
 }
@@ -84,7 +146,9 @@
 }
 .theme-card-img img {
   width: 100% !important;
-  border-radius: 10px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
   margin: 0 !important;
   display: block;
 }
@@ -99,12 +163,9 @@
   margin-bottom: 0 !important;
   opacity: 0.9;
 }
-
-/* ===== Related projects ===== */
 .theme-projects {
   margin-top: 1.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid #3B5060;
 }
 .related-head {
   font-size: 1.15rem !important;
@@ -121,11 +182,35 @@
 .research-project strong {
   font-size: 0.92rem;
 }
+
+/* ===== Research theme cards: light mode colors (default) ===== */
+.theme-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5DCCD;
+}
+.theme-projects {
+  border-top: 1px solid #E5DCCD;
+}
 .research-project em {
-  color: #C5CCDA;
+  color: #4A5468;
 }
 .theme-card a:hover {
-  color: #EA9580;
+  color: #1C2541;
+}
+
+/* ===== Research theme cards: dark mode colors ===== */
+.dark .theme-card {
+  background-color: #2C3A5E;
+  border-color: #3A4A72;
+}
+.dark .theme-projects {
+  border-top-color: #3A4A72;
+}
+.dark .research-project em {
+  color: #C5CCDA;
+}
+.dark .theme-card a:hover {
+  color: #F0BC7E;
 }
 
 @media (max-width: 700px) {
